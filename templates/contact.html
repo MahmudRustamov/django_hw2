@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Contact Information</title>
+    <link rel="stylesheet" href="{% static 'css/contact.css' %}">
+    <!-- Font Awesome for icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Contact Information</h1>
+    </div>
+
+    <div class="contact-card">
+      <div class="contact-item">
+        <span class="label"><i class="fa-solid fa-user"></i> Name</span>
+        <span class="value">{{ name }} {{ surname }}</span>
+      </div>
+
+      <div class="contact-item">
+        <span class="label"><i class="fa-solid fa-cake-candles"></i> Age</span>
+        <span class="value">{{ age }}</span>
+      </div>
+
+      <div class="contact-item">
+        <span class="label"><i class="fa-solid fa-location-dot"></i> Location</span>
+        <span class="value">{{ location }}</span>
+      </div>
+
+      <div class="contact-item">
+        <span class="label"><i class="fa-solid fa-phone"></i> Phone</span>
+        <span class="value"><a href="tel:{{ phone }}">{{ phone }}</a></span>
+      </div>
+
+      <div class="contact-item">
+        <span class="label"><i class="fa-brands fa-telegram"></i> Telegram</span>
+        <span class="value"><a href="https://t.me/{{ telegram }}" target="_blank">{{ telegram }}</a></span>
+      </div>
+
+      <div class="contact-item">
+        <span class="label"><i class="fa-solid fa-envelope"></i> Email</span>
+        <span class="value"><a href="mailto:{{ email }}">{{ email }}</a></span>
+      </div>
+    </div>
+
+    <!-- Back Home button -->
+    <div class="back-home">
+      <a href="{% url 'pages:about' %}"><i class="fa-solid fa-arrow-left"></i> Back Home</a>
+    </div>
+  </div>
+</body>
+</html>

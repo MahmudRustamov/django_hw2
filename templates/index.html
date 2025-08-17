@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Mahmud</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header class="main-header">
+        <a href="{% url 'pages:contact' %}" class="contact-button-header">Contact</a>
+    </header>
+
+    <main>
+        <section class="about-section">
+            <h3>A BIT ABOUT ME</h3>
+            <h1>Who Am I?</h1>
+
+            <div class="profile-img">
+                <img src="{% static 'images/user.jpg' %}" alt="Mahmud">
+            </div>
+
+            <p>
+                Hi, I’m <strong>Mahmud</strong> from Uzbekistan. I am passionate about 
+                <strong>backend development</strong> and currently learning 
+                <strong>Python</strong> and <strong>Django</strong>. I already know 
+                Python up to the OOP level and I’m working on building efficient 
+                and scalable backend systems.<br><br>
+                I’m also improving my <strong>English</strong> (B2 → C2) and learning 
+                <strong>Russian</strong>. My dream is to live and work in the 
+                <strong>United States of America</strong>, where I can achieve my 
+                professional goals. In my free time, I enjoy <strong>football</strong> 
+                and exploring new skills.
+            </p>
+
+            <div class="services">
+                <div class="card">
+                    <div class="icon">⚙️</div>
+                    <h2>Backend Development</h2>
+                    <a href="#">MORE</a>
+                </div>
+
+                <div class="card">
+                    <div class="icon">💻</div>
+                    <h2>Web Applications</h2>
+                    <a href="#">MORE</a>
+                </div>
+
+                <div class="card">
+                    <div class="icon">📂</div>
+                    <h2>Software</h2>
+                    <a href="#">MORE</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+</body>
+</html>
